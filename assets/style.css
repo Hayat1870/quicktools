@@ -28,3 +28,5 @@ nav{display:flex;gap:22px;flex-wrap:wrap}nav a:hover{color:#fff}@media(max-width
 nav a{margin-left:22px}
 .stats{display:flex!important;flex-direction:row!important}
 .card{display:block!important}
+
+.badge2{display:inline-block;padding:3px 10px;border-radius:999px;background:#10b98126;color:#6ee7b7;font-size:12px;font-weight:700;margin:4px 0 8px}
