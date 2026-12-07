@@ -24,3 +24,7 @@ a{color:#93c5fd}
 .go{display:inline-block;margin-top:14px;color:#93c5fd;font-weight:700}.why{margin-top:20px}
 
 nav{display:flex;gap:22px;flex-wrap:wrap}nav a:hover{color:#fff}@media(max-width:700px){nav{gap:12px}nav a{font-size:13px}}
+.ic{width:58px!important;height:58px!important;flex:none}
+nav a{margin-left:22px}
+.stats{display:flex!important;flex-direction:row!important}
+.card{display:block!important}
