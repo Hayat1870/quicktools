@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Age Calculator Online Free — QuickTools</title><meta name="description" content="Calculate your exact age in years, months and days from your date of birth — free online age calculator.">
+<link rel="canonical" href="https://hayat1870.github.io/quicktools/age-calculator.html"><meta property="og:title" content="Age Calculator Online Free"><meta property="og:description" content="Calculate your exact age in years, months and days from your date of birth — free online age calculator."><meta property="og:type" content="website">
+<link rel="stylesheet" href="assets/style.css"></head><body>
+<header><a href="index.html">⚡ QuickTools</a><nav><a href="index.html">All Tools</a></nav></header>
+<main><h1>Age Calculator Online Free</h1><p class="sub">Calculate your exact age in years, months and days from your date of birth — free online age calculator.</p>
+<!-- AdSense ad slot: insert ad code here after approval -->
+<div class="tool"><label>Date of birth</label><input type="date" id="dob"><button id="go">Calculate Age</button><div class="result" id="out" hidden></div></div>
+<h2>How to use this age calculator</h2><p>Use the tool above — it works instantly in your browser on phone or computer. No sign-up, no installation, and your files and text are never uploaded to a server.</p>
+<h2>Frequently asked questions</h2><h3>How exact is the result?</h3><p>It calculates full years, months and remaining days from your birth date to today.</p><h3>Is my birth date stored?</h3><p>No, calculation is done in your browser.</p>
+<p><a href="index.html">← Browse all free tools</a></p></main>
+<footer><span>© 2026 QuickTools — Free online tools that respect your privacy.</span><a class="mailbtn" href="mailto:rajoka1870@gmail.com" aria-label="Email us"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a></footer>
+<script>go.onclick=()=>{if(!dob.value)return alert('Select your date of birth');const b=new Date(dob.value),n=new Date();let y=n.getFullYear()-b.getFullYear(),m=n.getMonth()-b.getMonth(),d=n.getDate()-b.getDate();if(d<0){m--;d+=new Date(n.getFullYear(),n.getMonth(),0).getDate()}if(m<0){y--;m+=12}const days=Math.floor((n-b)/864e5);out.hidden=false;out.innerHTML=`<b>${y} years, ${m} months, ${d} days</b><br>Total days lived: ${days.toLocaleString()}`};</script></body></html>

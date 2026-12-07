@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hayat1870.github.io/quicktools/sitemap.xml
