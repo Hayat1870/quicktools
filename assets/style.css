@@ -17,3 +17,10 @@ footer{padding:30px 5%;border-top:1px solid #ffffff1a;color:#8b96c4;display:flex
 .mailbtn{display:inline-flex;width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#ea4335,#fbbc05);align-items:center;justify-content:center;transition:.2s}.mailbtn:hover{transform:scale(1.1)}
 .mailbtn svg{width:22px;height:22px;fill:#fff}
 a{color:#93c5fd}
+
+.hero{text-align:center;padding:30px 0 10px}.badge{display:inline-block;padding:8px 18px;border-radius:999px;background:#ffffff14;border:1px solid #ffffff2a;color:#c7d2fe;font-weight:600;margin-bottom:22px}
+.hero .sub{margin:0 auto}.stats{display:flex;gap:40px;justify-content:center;margin-top:34px}.stats div{display:flex;flex-direction:column}.stats b{font-size:32px;color:#fff}.stats span{color:#8b96c4}
+.ic{width:58px;height:58px;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:27px;font-weight:900;color:#fff;margin-bottom:16px;box-shadow:0 10px 24px #0007}
+.go{display:inline-block;margin-top:14px;color:#93c5fd;font-weight:700}.why{margin-top:20px}
+
+nav{display:flex;gap:22px;flex-wrap:wrap}nav a:hover{color:#fff}@media(max-width:700px){nav{gap:12px}nav a{font-size:13px}}
