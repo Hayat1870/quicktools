@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OpenWorker: Free AI Coworker App — How to Install and Use It | QuickTools</title><meta name="description" content="OpenWorker is a free AI coworker desktop app by Andrew Ng. Learn how to install it on Mac or Windows, connect a model, and run your first task step by step."><link rel="canonical" href="https://hayat1870.github.io/quicktools/openworker-free-ai-coworker.html"><link rel="stylesheet" href="assets/style.css"><script async src="https://www.googletagmanager.com/gtag/js?id=G-GPKKBNP26H"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GPKKBNP26H');</script></head><body><header><a href="index.html">⚡ QuickTools</a><nav><a href="index.html">Home</a><a href="image-compressor.html">Image Tools</a><a href="ai-tools.html">AI Tools</a><a href="blog.html">Blog</a><a href="services.html">Hire Us</a><a href="contact.html">Contact</a></nav></header><main><article class="tool"><h1>OpenWorker: Free AI Coworker App — How to Install and Use It</h1><p><em>Updated 8 December 2026 · Free &amp; open source · Mac and Windows</em></p>
+<p>Most AI tools live in a browser tab and forget your files the moment you close it. <strong>OpenWorker</strong> is different: it is a free desktop app, released on Andrew Ng's GitHub account, that works like an AI coworker on your own computer. You point it at a folder, ask for something real — a one-page brief from meeting notes, an organised folder, a reviewed document — and it prepares the work for you, asking for approval before it acts. You do not need to write code to use it.</p>
+<p>It is also one of the most talked-about free tools right now: it gained about 1,400 GitHub stars in the week of 30 November to 6 December 2026 and had more than 21,000 stars when we checked on 8 December 2026. Here is how to install it and run your first task.</p>
+<h2>What OpenWorker can do</h2>
+<p>OpenWorker is built for everyday work, not just coding. Based on its official documentation, you can use it to:</p>
+<ul>
+<li><strong>Research and create</strong> — turn notes, files and research into briefs, documents, spreadsheets and reports.</li>
+<li><strong>Work across your tools</strong> — connect apps such as GitHub, Slack, email and calendars, and add more tools through MCP.</li>
+<li><strong>Automate recurring work</strong> — schedule things like a morning brief, with a transcript you can review afterwards.</li>
+<li><strong>Review code and security risks</strong> — scan code and dependencies, with proposed fixes checked again before you approve them.</li>
+</ul>
+<p>The important part is control: the app is local-first, meaning the agent, your conversations and your model keys live on your machine, and actions are approval-gated by default. Dangerous or irreversible operations always need a human, even in full auto-approve mode.</p>
+<h2>What you need before you start</h2>
+<ul>
+<li>A Mac with Apple Silicon (macOS 12 or later) or a Windows 10/11 PC (64-bit).</li>
+<li>A model to power it. OpenWorker itself is free, but it does not include an AI model. You either add your own API key from a provider such as OpenAI, Anthropic (Claude), Google Gemini or OpenRouter — which may cost money depending on the provider — or run a model locally for free with <strong>Ollama</strong>.</li>
+<li>A folder with a few text or Markdown notes for your first test task.</li>
+</ul>
+<h2>How to install OpenWorker</h2>
+<ol>
+<li>Go to the official project page: <a href="https://github.com/andrewyng/openworker" rel="noopener" target="_blank">github.com/andrewyng/openworker</a>. Always download from the official page, not from random download sites.</li>
+<li>Download the installer for your system — macOS (Apple Silicon) or Windows 10/11 (x64). The Mac app is signed and notarised and updates itself automatically.</li>
+<li>Open the downloaded file and install the app like any normal desktop program.</li>
+<li><strong>Windows users:</strong> the Windows build is not code-signed yet, so Windows SmartScreen will show a warning. This is expected for now — the project says signing is in progress. Only continue if you downloaded the file from the official page above.</li>
+</ol>
+<h2>Connect a model</h2>
+<ol>
+<li>Open OpenWorker and go to <strong>Settings → Models &amp; Keys</strong>.</li>
+<li>Choose a cloud provider and paste your API key, <em>or</em> point the app at a local model running in Ollama if you want everything to stay on your computer.</li>
+<li>Save, and you are ready for your first task. You can switch models later in the same settings screen.</li>
+</ol>
+<h2>Try your first task (5 minutes)</h2>
+<p>The project's own suggested first task is a good test because it needs no connected apps:</p>
+<ol>
+<li>Create a folder and put a few meeting notes or text files in it.</li>
+<li>Start a new session in OpenWorker and give it access to that folder.</li>
+<li>Ask: <em>"Read the meeting notes in this folder. Create a one-page brief with the key decisions, open questions and next steps. Save it as brief.md. Leave the original notes unchanged and ask before writing the brief."</em></li>
+<li>Watch the activity as it works, and review any approval request before it writes the file.</li>
+<li>Open <strong>brief.md</strong> in your folder and check the result. Then continue in the same session, for example: <em>"Make the next steps more specific, and flag anything without an owner."</em></li>
+</ol>
+<h2>Honest limits to know</h2>
+<ul>
+<li><strong>It is an open beta.</strong> Expect rough edges; the app updates automatically as fixes are released.</li>
+<li><strong>The app is free, the model may not be.</strong> Cloud API keys are billed by their providers. A local Ollama model avoids that cost but needs a reasonably capable computer and is usually less powerful.</li>
+<li><strong>Review before you approve.</strong> Approval gates only help if you actually read what the agent wants to do, especially when it can write files or run commands.</li>
+</ul>
+<h2>Frequently asked questions</h2>
+<h3>Is OpenWorker really free?</h3>
+<p>Yes — the app is free and open source under the MIT licence. Your only possible cost is the AI model you connect, and you can avoid that by running a local model with Ollama.</p>
+<h3>Do I need to know how to code?</h3>
+<p>No. The desktop app is made for everyday work like briefs, documents and organising files. Developers can also use its separate Harness SDK to build their own agentic apps, but that is optional.</p>
+<h3>Is my data private?</h3>
+<p>The app is local-first: conversations, connector tokens and model keys are stored on your machine. If you connect a cloud model, the text sent to that provider is handled under that provider's own policy, so choose a local model for sensitive files.</p>
+<p>Want more free tools like this? See our <a href="best-free-ai-tools.html">10 Best Free AI Tools in 2026</a> and the full <a href="ai-tools.html">AI Tools Directory</a>, or use our free <a href="index.html">browser tools</a> — no sign-up needed.</p></article></main><footer><span>© 2026 QuickTools · <a href="about.html">About</a> · <a href="privacy-policy.html">Privacy</a> · <a href="contact.html">Contact</a></span><a class="mailbtn" href="mailto:rajoka1870@gmail.com" aria-label="Email us"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg></a></footer></body></html>
